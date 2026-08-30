@@ -34,8 +34,8 @@ function buildIndex(): Item[] {
   const items: Item[] = [];
 
   [
+    { id: 'tm-projects',   label: 'Projects',  sub: 'shipped + in-flight',             kw: 'projects shipped sesh' },
     { id: 'tm-now',        label: 'Activity',  sub: 'live commits, reading, activity', kw: 'now activity live feed' },
-    { id: 'tm-projects',   label: 'Projects',  sub: 'shipped + in-flight',             kw: 'projects shipped' },
     { id: 'tm-experience', label: 'Work',      sub: 'Hinge · Amazon · Microsoft',      kw: 'work experience job' },
     { id: 'tm-skills',     label: 'Stack',     sub: 'Mobile · Web · AI · Tools',       kw: 'stack skills tech' },
     { id: 'tm-contact',    label: 'Contact',   sub: J.email,                           kw: 'contact ping email' },

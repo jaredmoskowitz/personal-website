@@ -1,9 +1,6 @@
 import { NextResponse } from 'next/server';
+import { normalizeRepo } from '@/lib/repos';
 import { getData } from '@/lib/storage';
-
-const REPO_ALIASES: Record<string, string> = {
-  vault: 'sesh',
-};
 
 export interface LiveEvent {
   type:    string;
@@ -58,16 +55,14 @@ export async function GET() {
       }> = await res.json();
       githubCommits = events
         .filter(e => e.type === 'PushEvent' && e.payload.commits?.length)
-        .flatMap(e => {
-          const repoSlug = e.repo.name.split('/')[1] ?? e.repo.name;
-          const repoName = `${e.repo.name.split('/')[0]}/${REPO_ALIASES[repoSlug] ?? repoSlug}`;
-          return (e.payload.commits || []).map(c => ({
-            repo: repoName,
+        .flatMap(e =>
+          (e.payload.commits || []).map(c => ({
+            repo: normalizeRepo(e.repo.name),
             msg:  c.message.split('\n')[0].slice(0, 80),
             sha:  c.sha.slice(0, 7),
             date: e.created_at,
-          }));
-        });
+          }))
+        );
     }
   } catch {
     // GitHub unreachable
@@ -85,7 +80,7 @@ export async function GET() {
       type:   'commit',
       sha:    c.sha.slice(0, 7),
       text:   c.msg,
-      source: c.repo.split('/')[1] ?? c.repo,
+      source: normalizeRepo(c.repo).split('/')[1] ?? c.repo,
       time:   relativeTime(c.date),
       date:   c.date,
     }));

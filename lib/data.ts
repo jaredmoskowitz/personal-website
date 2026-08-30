@@ -145,14 +145,14 @@ export const JARED = {
     Tools:          ["Xcode", "Git", "Figma", "Lokalise", "Turborepo", "App Store Connect", "Firebase"],
   },
   commits: [
-    { repo: "jaredmoskowitz/sesh",          msg: "ai: tool-calling findSongs now filters by BPM range",               when: "3h ago",    sha: "9c4a1bd" },
+    { repo: "VeryLegit/sesh",               msg: "ai: tool-calling findSongs now filters by BPM range",               when: "3h ago",    sha: "9c4a1bd" },
     { repo: "jaredmoskowitz/today",         msg: "motion: spring curve on task completion feels right now",           when: "yesterday", sha: "1f0c2e7" },
     { repo: "jaredmoskowitz/workwithjared", msg: "activity: real commits hooked up from profile.yaml",               when: "2d ago",    sha: "ae3119f" },
     { repo: "moskowitzlabs/platform",       msg: "agent: QA skill now validates design tokens before deploy",        when: "3d ago",    sha: "5b88c11" },
-    { repo: "jaredmoskowitz/sesh",          msg: "subscriptions: tier-gated token budgets with cost analytics",      when: "4d ago",    sha: "c7711a4" },
+    { repo: "VeryLegit/sesh",               msg: "subscriptions: tier-gated token budgets with cost analytics",      when: "4d ago",    sha: "c7711a4" },
     { repo: "jaredmoskowitz/today",         msg: "supabase: offline-first sync handles conflict resolution",         when: "5d ago",    sha: "20fa3c9" },
     { repo: "moskowitzlabs/platform",       msg: "ssr: ISR tag-based revalidation keeps content fresh instantly",   when: "1w ago",    sha: "84dd06e" },
-    { repo: "jaredmoskowitz/sesh",          msg: "fractional-indexing: drag-and-drop order persists across sessions", when: "1w ago",  sha: "f12bb71" },
+    { repo: "VeryLegit/sesh",               msg: "fractional-indexing: drag-and-drop order persists across sessions", when: "1w ago",  sha: "f12bb71" },
   ],
   reading: [
     { title: "The Grug Brained Developer",                             source: "grugbrain.dev",          date: "May 11" },
@@ -212,5 +212,5 @@ export const EE_RESPONSES: Record<string, string[]> = {
   whoami: ["$ whoami", "> visitor — welcome.", "> tell me what you're building →", "> jared@jaredmoskowitz.com"],
   sudo:   ["$ sudo",   "> permission denied. (not your machine.)"],
   vim:    ["$ vim",    "> :q to exit. (you'd have to close the tab.)"],
-  ls:     ["$ ls ~",   "> whoami  shipped  work  stack  now  ping"],
+  ls:     ["$ ls ~",   "> whoami  shipped  now  work  stack  ping"],
 };

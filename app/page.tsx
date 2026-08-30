@@ -26,8 +26,8 @@ export default function Home() {
           <style>{`@media (max-width: 760px) { .tm-main { padding: 32px 18px 80px !important; } }`}</style>
 
           <Hero />
-          <ActivitySection />
           <ProjectsSection />
+          <ActivitySection />
           <ExperienceSection />
           <SkillsSection />
           <ContactSection />

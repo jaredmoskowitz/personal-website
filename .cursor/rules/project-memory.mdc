@@ -1,0 +1,25 @@
+---
+description: Project conventions and workflow — ship changes, repo aliases, site structure
+alwaysApply: true
+---
+
+# personal-website project memory
+
+## Ship workflow
+
+After making site or script changes, **always commit and push** without waiting to be asked. Deploy is automatic via Vercel on push to `main`.
+
+## Repo aliases
+
+- **Sesh** is the product name; the local checkout is `~/workspace/vault` and GitHub is `VeryLegit/vault`.
+- Display and API output should show `sesh`, not `vault` — use `lib/repos.ts` (`normalizeRepo`, `displayRepoSlug`).
+
+## Site structure
+
+- **Shipped** (`tm-projects`) comes right after the hero, before activity/now.
+- Sesh is the first featured project in `lib/data.ts` `featured`.
+- Head Table: `VeryLegit/head-table`, site at https://headtable.live/
+
+## Activity sync
+
+Tracked repos live in `scripts/sync.py` and `scripts/backfill-commits.sh`. Vault/Sesh is first in the list.

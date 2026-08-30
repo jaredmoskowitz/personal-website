@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { normalizeRepo } from '@/lib/repos';
 import { getData } from '@/lib/storage';
 
 const GITHUB_USER = 'jaredmoskowitz';
@@ -55,7 +56,7 @@ export async function GET() {
         .filter(e => e.type === 'PushEvent' && e.payload.commits?.length)
         .flatMap(e =>
           (e.payload.commits || []).map(c => ({
-            repo: e.repo.name,
+            repo: normalizeRepo(e.repo.name),
             msg:  c.message.split('\n')[0].slice(0, 80),
             sha:  c.sha.slice(0, 7),
             when: relativeTime(e.created_at),
@@ -77,7 +78,11 @@ export async function GET() {
     })
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
     .slice(0, 20)
-    .map(({ date, ...rest }) => ({ ...rest, when: rest.when || relativeTime(date) }));
+    .map(({ date, ...rest }) => ({
+      ...rest,
+      repo: normalizeRepo(rest.repo),
+      when: rest.when || relativeTime(date),
+    }));
 
   return NextResponse.json({ commits: merged });
 }
