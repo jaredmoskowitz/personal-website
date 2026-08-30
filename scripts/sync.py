@@ -74,7 +74,6 @@ REPOS = [
     ("jaredmoskowitz/love-text-bot",          os.path.expanduser("~/workspace/love-text-bot")),
     ("jaredmoskowitz/work-with-jared",        os.path.expanduser("~/workspace/work-with-jared")),
     ("jaredmoskowitz/personal-website",       os.path.expanduser("~/workspace/personal-website")),
-    ("jaredmoskowitz/mr-meeseeks",            os.path.expanduser("~/workspace/mr-meeseeks")),
 ]
 
 CHROME_HISTORY = os.path.expanduser(

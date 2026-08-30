@@ -124,11 +124,11 @@ export const JARED = {
       links: [{ label: "In progress", url: "#" }],
     },
     {
-      name:  "Mr. Meeseeks",
-      tag:   "Recursive subagent spawning for Claude Code.",
-      desc:  "Skill that is a recursive wrapper around /goal. In trying to reach its goal it will call additional /mr-meeseeks to help achieve the goal until it can no longer exist anymore.",
-      stack: ["Claude Code"],
-      links: [{ label: "GitHub", url: "https://github.com/jaredmoskowitz/mr-meeseeks" }],
+      name:  "Head Table",
+      tag:   "To-scale floor plans and seating charts for event planners.",
+      desc:  "Mapped venues, tent presets with pole clearance, drag-and-drop seating with rules and autoseat, and vendor-ready PDF exports — place cards, table cards, floor plans, rental counts. One shared plan for the planner, couple, venue, and rental company.",
+      stack: ["Next.js", "TypeScript", "Supabase", "Stripe", "pdf-lib", "Tailwind"],
+      links: [{ label: "Site", url: "https://headtable.live/" }],
     },
     {
       name:  "DripDrop",
