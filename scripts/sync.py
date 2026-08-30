@@ -70,6 +70,7 @@ REPOS = [
     ("jaredmoskowitz/meta-engine",            os.path.expanduser("~/workspace/meta-engine")),
     ("jaredmoskowitz/overtone",               os.path.expanduser("~/workspace/overtone")),
     ("VeryLegit/expert",                      os.path.expanduser("~/workspace/expert")),
+    ("VeryLegit/head-table",                  os.path.expanduser("~/workspace/head-table")),
     ("jaredmoskowitz/love-text-bot",          os.path.expanduser("~/workspace/love-text-bot")),
     ("jaredmoskowitz/work-with-jared",        os.path.expanduser("~/workspace/work-with-jared")),
     ("jaredmoskowitz/personal-website",       os.path.expanduser("~/workspace/personal-website")),

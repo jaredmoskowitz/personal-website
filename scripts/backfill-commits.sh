@@ -32,6 +32,7 @@ REPOS=(
   "jaredmoskowitz/meta-engine:$HOME/workspace/meta-engine"
   "jaredmoskowitz/overtone:$HOME/workspace/overtone"
   "VeryLegit/expert:$HOME/workspace/expert"
+  "VeryLegit/head-table:$HOME/workspace/head-table"
   "jaredmoskowitz/love-text-bot:$HOME/workspace/love-text-bot"
   "jaredmoskowitz/work-with-jared:$HOME/workspace/work-with-jared"
   "jaredmoskowitz/personal-website:$HOME/workspace/personal-website"
