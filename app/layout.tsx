@@ -15,12 +15,8 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://jaredmoskowitz.com'),
   title: 'Jared Moskowitz',
   description: 'Senior iOS engineer. Building at Hinge + Moskowitz Labs.',
-  icons: {
-    icon: [
-      { url: '/favicon.svg', type: 'image/svg+xml' },
-      { url: '/favicon.ico' },
-    ],
-  },
+  // Icons come from the file conventions app/icon.svg and app/favicon.ico.
+  // File-based metadata overrides an `icons` object here, so don't add one.
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
