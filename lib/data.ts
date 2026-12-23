@@ -138,6 +138,13 @@ export const JARED = {
       links: [{ label: "GitHub", url: "https://github.com/jaredmoskowitz/imessage-mcp" }],
     },
     {
+      name:  "imessage-group-agent",
+      tag:   "Turns a Mac into a group-chat assistant that answers from shared notes.",
+      desc:  "A Claude Code skill that sets up an agent on a dedicated iMessage group. Friends text it questions about a trip or event; it answers only from a shared notes file, logs new details with who said them and when, and refuses everything else. Locked down: no shell, no web fetching, one editable file, and it never stops for approvals a texter could grant. Built for a bachelor party.",
+      stack: ["Claude Code", "Channels", "iMessage"],
+      links: [{ label: "GitHub", url: "https://github.com/jaredmoskowitz/claude-imessage-group-agent" }],
+    },
+    {
       name:  "SwipeClean",
       tag:   "Clean your Gmail inbox by swiping through senders.",
       desc:  "Native iOS and Android app — no backend. Scans your last 6 months of Gmail, groups by sender, scores using heuristics and on-device ML, and lets you swipe left to block or right to keep. Blocked senders are auto-filtered to trash.",
